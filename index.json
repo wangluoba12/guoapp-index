@@ -114,6 +114,20 @@
       }
     },
     {
+      "id": "hongguo",
+      "name": "红果",
+      "version": "1.0.9",
+      "description": "短剧 · 漫剧 · AI 剧 · 听书",
+      "api": 1,
+      "adult": false,
+      "repo": "wangluoba12/hongguo",
+      "tag": "v1.0.9",
+      "sha256": {
+        "manifest.json": "4ab017d851ac5112f82e16d47ee1424be096f0d81bf97a4b8393abde603d3c98",
+        "main.js": "f14867bcd54eb7fcc974e73558c5d7f6d0ce41e90013342a7eb5b3c5bd492e2a"
+      }
+    },
+    {
       "id": "huangdou",
       "name": "黄豆",
       "version": "1.0.0",
