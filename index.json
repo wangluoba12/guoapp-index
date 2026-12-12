@@ -266,6 +266,20 @@
         "manifest.json": "8d7c1e5d2e92dcc70f37310416b1320ce595f3dba1830eef570bf665e2c934e6",
         "main.js": "12f676e06f4ba4911a76e8780c62692d7259124bb6a03c6fa7ddfdcbae4c6a93"
       }
+    },
+    {
+      "id": "maccms",
+      "name": "苹果CMS",
+      "version": "1.0.1",
+      "description": "苹果CMS v10 · 多线路按集配对",
+      "api": 1,
+      "adult": false,
+      "repo": "wangluoba12/maccms",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "6af473b6d71823676fb5970a4d8ac52443c74456c6b5fe085bf649be07b397ab",
+        "main.js": "794ddec1b9ad92799f52ba5311b586383d5b9e305396efaeb65385dad8200bad"
+      }
     }
   ]
 }
