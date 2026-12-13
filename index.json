@@ -158,15 +158,15 @@
     {
       "id": "huangguo-video",
       "name": "黄果视频",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "视频剧集",
       "api": 1,
       "adult": true,
-      "repo": "guoapp-modules/huangguo-video",
-      "tag": "v1.0.1",
+      "repo": "wangluoba12/huangguo-video",
+      "tag": "v1.0.2",
       "sha256": {
-        "manifest.json": "a08630adbd41b4856b251aa1f5588bbe5d8087147c823c75a70f176d5f8ab2d4",
-        "main.js": "317cc53266d1493b510e6d37cfd255a88e552224a469e0b96d41a8bfa21dc62e"
+        "manifest.json": "fa503589e3d26f0a91b8ae319b76fa3c0b93ca9500f438d6a20afd76c9277136",
+        "main.js": "1d7f95094fe7ac011a1bf386fc617b109291e10e982b32b8da33f6c744ebfc27"
       }
     },
     {
@@ -256,15 +256,15 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.0.2",
+      "version": "2.0.1",
       "description": "分类短剧 · 在线搜索",
-      "api": 1,
+      "api": 2,
       "adult": true,
-      "repo": "guoapp-modules/yeguo",
-      "tag": "v1.0.2",
+      "repo": "wangluoba12/yeguo",
+      "tag": "v2.0.1",
       "sha256": {
-        "manifest.json": "8d7c1e5d2e92dcc70f37310416b1320ce595f3dba1830eef570bf665e2c934e6",
-        "main.js": "12f676e06f4ba4911a76e8780c62692d7259124bb6a03c6fa7ddfdcbae4c6a93"
+        "manifest.json": "6673113efd41f0151bdf525678c744ef2925a4defede683cf3eefd9be289f6b9",
+        "main.js": "309cee7bc168caf21add6282671db80833b35ebfac4d9c67eb259a6a778e04ff"
       }
     },
     {
