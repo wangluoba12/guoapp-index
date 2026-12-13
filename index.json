@@ -258,12 +258,12 @@
       "name": "野果",
       "version": "2.0.1",
       "description": "分类短剧 · 在线搜索",
-      "api": 2,
+      "api": 1,
       "adult": true,
       "repo": "wangluoba12/yeguo",
       "tag": "v2.0.1",
       "sha256": {
-        "manifest.json": "6673113efd41f0151bdf525678c744ef2925a4defede683cf3eefd9be289f6b9",
+        "manifest.json": "b73967947d77352466538f4c766f71edc01f4cd847dda3df17d0bf0598344469",
         "main.js": "309cee7bc168caf21add6282671db80833b35ebfac4d9c67eb259a6a778e04ff"
       }
     },
