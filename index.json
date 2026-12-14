@@ -4,15 +4,15 @@
     {
       "id": "beabox",
       "name": "笔盒",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "description": "分类视频 · 在线搜索",
       "api": 1,
       "adult": true,
       "repo": "wangluoba12/beabox",
-      "tag": "v2.0.2",
+      "tag": "v2.0.3",
       "sha256": {
-        "manifest.json": "42648529f84c03b9bd74c230a6c286b17edbd186a981699aa3e909d9977b664d",
-        "main.js": "31f1f890b37ef16aeb4e8daf1eda9d7bfcee9eef302583c6d256dca4d0b45fa6"
+        "manifest.json": "0dc1b564fa77ec01545f913343b77a6ad94400a7c8700bf8055b626fd64c4806",
+        "main.js": "135c855e997e4fca9cdcdb90e33d898bf0dd0ec792ded8ed4f8d2d877bc43d06"
       }
     },
     {
