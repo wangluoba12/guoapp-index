@@ -125,7 +125,8 @@
       "sha256": {
         "manifest.json": "4ab017d851ac5112f82e16d47ee1424be096f0d81bf97a4b8393abde603d3c98",
         "main.js": "f14867bcd54eb7fcc974e73558c5d7f6d0ce41e90013342a7eb5b3c5bd492e2a"
-      }
+      },
+      "bundled": true
     },
     {
       "id": "huangdou",
@@ -265,20 +266,6 @@
       "sha256": {
         "manifest.json": "b73967947d77352466538f4c766f71edc01f4cd847dda3df17d0bf0598344469",
         "main.js": "309cee7bc168caf21add6282671db80833b35ebfac4d9c67eb259a6a778e04ff"
-      }
-    },
-    {
-      "id": "maccms",
-      "name": "苹果CMS",
-      "version": "1.0.2",
-      "description": "苹果CMS v10 · 多线路按集配对",
-      "api": 1,
-      "adult": false,
-      "repo": "wangluoba12/maccms",
-      "tag": "v1.0.2",
-      "sha256": {
-        "manifest.json": "d2cc1d4fbcf5d7a2209da68348d1b593dbcd3e2e3540d60078fb9d556cfa61f9",
-        "main.js": "c4c67ea8847d0fc9d312dad6066e2c3510e9572b822d1773eb8bbdd2de0896b9"
       }
     }
   ]
