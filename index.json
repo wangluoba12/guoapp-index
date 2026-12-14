@@ -267,6 +267,20 @@
         "manifest.json": "b73967947d77352466538f4c766f71edc01f4cd847dda3df17d0bf0598344469",
         "main.js": "309cee7bc168caf21add6282671db80833b35ebfac4d9c67eb259a6a778e04ff"
       }
+    },
+    {
+      "id": "maccms",
+      "name": "苹果",
+      "version": "1.0.11",
+      "description": "对接苹果CMS v10 标准 JSON 接口，每个采集源独立展开选集（暴风/极速分组显示）",
+      "api": 1,
+      "adult": false,
+      "repo": "wangluoba12/maccms",
+      "tag": "v1.0.11",
+      "sha256": {
+        "manifest.json": "d1e1e5270984333b080da8e1b4f6da84097fb3322845d6c5ee73c81759c2fce9",
+        "main.js": "7a437852a82e57dbfab5c599d256db7f75c80b59c23f593c4edde77039654145"
+      }
     }
   ]
 }
