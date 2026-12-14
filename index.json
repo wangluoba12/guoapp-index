@@ -272,7 +272,7 @@
       "id": "maccms",
       "name": "苹果",
       "version": "1.0.11",
-      "description": "对接苹果CMS v10 标准 JSON 接口，每个采集源独立展开选集（暴风/极速分组显示）",
+      "description": "对接苹果CMS v10，每个采集源独立展开选集（暴风/极速分组）v1.0.11",
       "api": 1,
       "adult": false,
       "repo": "wangluoba12/maccms",
