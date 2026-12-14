@@ -158,15 +158,15 @@
     {
       "id": "huangguo-video",
       "name": "黄果视频",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "视频剧集",
       "api": 1,
       "adult": true,
       "repo": "wangluoba12/huangguo-video",
-      "tag": "v1.0.2",
+      "tag": "v1.0.3",
       "sha256": {
-        "manifest.json": "fa503589e3d26f0a91b8ae319b76fa3c0b93ca9500f438d6a20afd76c9277136",
-        "main.js": "1d7f95094fe7ac011a1bf386fc617b109291e10e982b32b8da33f6c744ebfc27"
+        "manifest.json": "c264fb793e4ba5829544d6748f84b42c8b52cb8b142ffadfd786bd1bea80a235",
+        "main.js": "90ec3d66ce9df5304d1eaef63e9d92545be15c6dde124a8b48c2860aec627b9f"
       }
     },
     {
@@ -270,15 +270,15 @@
     {
       "id": "maccms",
       "name": "苹果CMS",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "苹果CMS v10 · 多线路按集配对",
       "api": 1,
       "adult": false,
       "repo": "wangluoba12/maccms",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "sha256": {
-        "manifest.json": "6af473b6d71823676fb5970a4d8ac52443c74456c6b5fe085bf649be07b397ab",
-        "main.js": "794ddec1b9ad92799f52ba5311b586383d5b9e305396efaeb65385dad8200bad"
+        "manifest.json": "d2cc1d4fbcf5d7a2209da68348d1b593dbcd3e2e3540d60078fb9d556cfa61f9",
+        "main.js": "c4c67ea8847d0fc9d312dad6066e2c3510e9572b822d1773eb8bbdd2de0896b9"
       }
     }
   ]
