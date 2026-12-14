@@ -18,15 +18,15 @@
     {
       "id": "chaoliu",
       "name": "潮流AV",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "description": "分类视频 · 在线搜索 · 1080P/720P",
       "api": 1,
       "adult": true,
       "repo": "wangluoba12/chaoliu",
-      "tag": "v1.0.10",
+      "tag": "v1.0.11",
       "sha256": {
-        "manifest.json": "122bc92482cc76d1e5386881fd9d858e7867a9f68649cd52ac2e022b62c79525",
-        "main.js": "50e583f22579f056e4f1453149bfbff14d2b4a58cfbfbd86e0843984f2fab2bc"
+        "manifest.json": "32bf228df74681a097a12212b07a601db944a803702f66b456d76452db635fd5",
+        "main.js": "bcf94b6fd712d1fb7ad4eab4d339c779c88981a9638b83705f106304277f8a91"
       }
     },
     {
