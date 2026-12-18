@@ -173,15 +173,15 @@
     {
       "id": "huangguoai",
       "name": "黄果 AI",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "description": "AI 短剧",
       "api": 1,
       "adult": true,
       "repo": "wangluoba12/huangguoai",
-      "tag": "v1.0.14",
+      "tag": "v1.0.15",
       "sha256": {
-        "manifest.json": "6580fffe6b7254d66285331b8fce28bdf56f565fe2948532449c21eeaf701bf7",
-        "main.js": "4327f02caf90ecebed528b7d3656d72e38f44ed92ffde713afa6fefded1130f5"
+        "manifest.json": "b739c863c3ec01131e569d6b1565a23bb4cd3aff9f37ecef034407125fff09b4",
+        "main.js": "561944409a30dab525562e32b95873a7391d2a7edbb96e1719f46c2195053701"
       }
     },
     {
